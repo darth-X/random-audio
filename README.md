@@ -20,7 +20,7 @@ After compiling and getting the executable, place it either inside the folder wh
 Run the executable and enter the limits for the random play time in seconds in the format `x y` after when the prompt asks. For now, only integers are accepted. But i will change it to float later<br>
 
 ## TODOs
-- [ ] a GUI?
+~~- [ ] a GUI?~~
 - [ ] better terminal output
 - [ ] write in rust to practice
 
